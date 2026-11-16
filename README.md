@@ -6,7 +6,7 @@ Principal Product Manager at Onclusive. I work on AI products (AI visibility, so
 - I build MCP servers, agents and skills that my team and I use every day.
 - I keep a human approval on anything a model wants to send.
 
-My work repositories are private because they run on company data. The case studies below show the method and the results, with mockups only (no screenshot) and no customer data.
+ The case studies below show the method and the results, with mockups only (no screenshot) and no customer data.
 
 ## Case studies
 
