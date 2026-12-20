@@ -1,6 +1,6 @@
 # Quentin Reant
 
-Principal Product Manager at Onclusive. I work on AI products (AI visibility, social listening, sentiment) and I build my own tools with Claude Code, so that product decisions come with evidence.
+Principal Product Manager at Onclusive. I work on AI products: GEO, which measures how AI assistants talk about a brand, and the AI features of Onclusive Social, our social listening platform (narrative detection, trendlines, sentiment, AI summaries) in more than 80 languages. I build my own tools with Claude Code, so that product decisions come with evidence.
 
 - I design AI features and write the evals that decide if they ship.
 - I build MCP servers, agents and skills that my team and I use every day.
@@ -13,7 +13,7 @@ Principal Product Manager at Onclusive. I work on AI products (AI visibility, so
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/Qreant/ai-pm-portfolio/tree/main/case-studies/01-product-signal"><img src="assets/product-signal.svg" alt="Product Signal architecture"></a><br><b>Product Signal</b><br>Customer feedback from six sources on 11 products, an MCP server for the team, and a classifier fixed with evals.</td>
-<td width="50%"><a href="https://github.com/Qreant/ai-pm-portfolio/tree/main/case-studies/02-geo-ai-visibility"><img src="assets/geo.svg" alt="GEO overview"></a><br><b>GEO, AI visibility</b><br>How AI assistants talk about a brand: prototype, specs and mockups, measurement rules, market watch, evals.</td>
+<td width="50%"><a href="https://github.com/Qreant/ai-pm-portfolio/tree/main/case-studies/02-geo-ai-visibility"><img src="assets/geo.svg" alt="GEO overview"></a><br><b>GEO, AI visibility</b><br>How AI assistants talk about a brand: from my prototype to market in 4 months, then more than 30 of the world's biggest brands within 6 months of launch.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Qreant/ai-pm-portfolio/tree/main/case-studies/03-cockpit"><img src="assets/cockpit.svg" alt="Cockpit queue"></a><br><b>Cockpit</b><br>My own PM workstation: one queue for Jira, mail and chat, replies drafted in my voice, every send approved by me.</td>
